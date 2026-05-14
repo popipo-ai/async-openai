@@ -29,7 +29,7 @@ webhook = ["webhook-types", "dep:base64", "dep:thiserror", "dep:hmac", "dep:sha2
 # start - Platform APIs
 audio = ["audio-types", "_api"]
 video = ["video-types", "_api"]
-image = ["image-types", "_api"]
+image = ["image-types", "_api", "dep:rand"]
 embedding = ["embedding-types", "_api"]
 evals = ["eval-types", "_api"]
 finetuning = ["finetuning-types", "_api"]
@@ -138,7 +138,6 @@ _api = [
     "dep:base64",
     "dep:bytes",
     "dep:futures",
-    "dep:rand",
     "dep:reqwest",
     "dep:thiserror",
     "dep:tokio",
